@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Pi with Needles</title>
+    <link rel="stylesheet" href="style.css" />
+    <script src="https://q5js.org/q5.js"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inconsolata:wght@200..900&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <main>
+      <section id="pi-calculation">
+        <div>
+          <h1>Estimating π with the Monte Carlo Method</h1>
+          <p>
+            <span class="label">Current Estimate of π: </span
+            ><span id="pi-value" class="number">Calculating...</span>
+          </p>
+          <p>
+            <span class="label">Dropped points: </span
+            ><span id="needle-count" class="number">0</span>
+          </p>
+          <p>
+            <span class="label">Points in circle: </span
+            ><span id="crossing-count" class="number">0</span>
+          </p>
+        </div>
+        <div>
+          <p>frame rate: <span id="frame-rate" class="number">0</span></p>
+          <p>
+            drops per frame:
+            <span id="drops-per-frame" class="number">0</span>
+          </p>
+          <p>drops drawn: <span id="drops-drawn" class="number">0</span></p>
+        </div>
+      </section>
+    </main>
+    <script type="module" src="sketch.js"></script>
+  </body>
+</html>
