@@ -12,8 +12,15 @@ body {
 
 main {
   display: flex;
+  flex-direction: column;
   justify-content: space-around;
   align-items: center;
+}
+
+@media (min-width: 600px) {
+  main {
+    flex-direction: row;
+  }
 }
 
 h1 {
@@ -26,7 +33,7 @@ h1 {
   left: 0px; */
   padding: 2em;
 
-  width: 30%;
+  /* width: 30%; */
   background: rgba(255, 255, 255, 0.8);
 }
 
